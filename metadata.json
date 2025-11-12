@@ -1,0 +1,5 @@
+{
+  "name": "China City Adjacency Viewer",
+  "description": "An application to display the adjacent prefecture-level administrative divisions for all cities in China, including their administrative codes.",
+  "requestFramePermissions": []
+}
